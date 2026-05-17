@@ -203,6 +203,23 @@ nav a:hover {
   font-weight: 600;
 }
 
+.project-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 16px;
+  background: #38bdf8;
+  color: #0a0f1c;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.project-link:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
 /* CONTACT */
 .contact-box {
   display: inline-block;
